@@ -1,34 +1,41 @@
-I have created a guitar practice software called Audio to Tab.
+# AUDIO-TO-TAB
 
-This program was created by an individual, so installation is entirely at your own risk.
+[日本語版はこちら](README.ja.md)
 
-Update History
-V1.0.2
-Improved TAB notation to make it easier to play with four fingers, using the 12th fret as the reference point.
+AUDIO-TO-TAB is a Windows application that separates the guitar part from a song and converts it into guitar TAB notation. It is also a practice tool for ear training, with a mixer specialised for listening closely to each part.
 
-Update History
-V1.0.1
-Added a master volume control to the 2C mixer section.
-Added PDF export function: pressing the button generates eighth-note chord strumming sheets for acoustic guitar.
-Fixed an issue where the entire screen would go black after restarting Windows following V1.0.1 installation.
+Current version: **V1.2.8**
 
-What Audio to Tab Can Do
-1. Create guitar TABs from audio files and video files.
-2. Supports a wide range of guitar tunings. The software will suggest suitable tuning options when generating TABs, though accuracy may vary.
-3. Automatically separates audio into individual tracks once a file is loaded.
-4. Select which tracks to include in the TAB, such as guitar only or all parts.
-5. For guitar TABs, choose to display parts split by left/right channels, split by high/low pitches, or unsplit.
-6. The 2C mixer lets you adjust the volume of each separated track.
-7. Adjust playback speed without changing pitch; includes AB repeat function to support ear training practice.
-8. Export your adjusted mix as a WAV file with all volume settings applied.
-9. Remove vocals to create karaoke versions, or remove guitar tracks to create guitar-less backing tracks.
-10. Analyze audio and generate TABs: select Guitar Pro, MIDI, or Text TAB format, specify your preferred save location, and the software will automatically create folders and save your files.
-11. Chord names are displayed above each measure.
-12. Generate power chord charts independently of full transcription results.
+## Download
 
-Additional Notes
-Please note that the AI transcription accuracy is still under development, so you may still need to rely on ear training. I hope this tool will serve as a helpful starting point and source of inspiration for your transcriptions.
-I sincerely hope this software becomes a trusted companion on your musical journey!
+Download `AudioToTab_Setup_1.2.8.exe` from the release page:
 
-From Freeman Music
+https://github.com/freemanmusic/AUDIO-TO-TAB/releases/tag/V1.2.8
 
+Japanese and English manuals (PDF) are included on the same page. Run the installer and follow the instructions.
+
+This software is **free of charge and provided without support**. Installation is entirely at your own risk.
+
+## What it can do
+
+- Separate the guitar from a song and create guitar TAB notation
+- Estimate the guitar tuning from the transcribed notes (standard, drop D, half step down, whole step down, drop C, and more; it honestly reports "unknown" when the clues are weak)
+- Mixer for ear-training practice: adjust each part's volume, listen to guitar only or guitar removed
+- A-B repeat, speed change, and pitch change (±12 semitones, speed unchanged) for ear training. The pitch setting is also reflected in transcription and WAV export, and resets to 0 every time the app starts
+- Stem separation to create guitar karaoke (guitar removed) and regular karaoke (vocals removed) backing tracks
+- Export separated audio as WAV files
+- Convert pasted text TAB into GP5 format
+
+The TAB aims to be readable and playable: it avoids open strings where possible, keeps fingering within a four-fret span, and does not chop sustained notes into small pieces.
+
+## Honest limits
+
+AI transcription cannot yet beat a human ear. Quiet notes may be missed, and sustained notes may be cut short. In the end, your own ear is still the best judge.
+
+Use the generated TAB as a starting point, then check and correct it with your own ears while listening to the guitar alone in the mixer. This app is meant to be a companion that trains your ear, not a replacement for it.
+
+## Copyright notice
+
+Please be careful about the copyright of the songs you transcribe. Use this software for personal practice only.
+
+From freeman music
